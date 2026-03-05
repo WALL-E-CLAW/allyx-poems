@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Five Poems for Allyx</title>
+    <style>
+      :root {
+        --bg1: #0f172a;
+        --bg2: #1e1b4b;
+        --card: rgba(255,255,255,0.08);
+        --text: #f8fafc;
+        --muted: #cbd5e1;
+        --accent: #a78bfa;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        color: var(--text);
+        background: radial-gradient(circle at top left, var(--bg2), var(--bg1));
+        min-height: 100vh;
+      }
+      main {
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 3rem 1.2rem 4rem;
+      }
+      h1 {
+        font-size: clamp(2rem, 5vw, 3.4rem);
+        margin: 0 0 .6rem;
+        text-align: center;
+        color: #ede9fe;
+      }
+      .subtitle {
+        text-align: center;
+        color: var(--muted);
+        margin-bottom: 2rem;
+      }
+      .grid {
+        display: grid;
+        gap: 1rem;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      }
+      article {
+        background: var(--card);
+        border: 1px solid rgba(255,255,255,0.12);
+        border-radius: 16px;
+        padding: 1rem 1rem 1.2rem;
+        backdrop-filter: blur(3px);
+      }
+      h2 {
+        margin: 0 0 .8rem;
+        font-size: 1.05rem;
+        color: var(--accent);
+      }
+      p {
+        margin: 0;
+        line-height: 1.6;
+        white-space: pre-line;
+      }
+      footer {
+        margin-top: 2rem;
+        text-align: center;
+        color: var(--muted);
+        font-size: .92rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Five Poems for Allyx</h1>
+      <p class="subtitle">A small collection, written with warmth.</p>
+
+      <section class="grid">
+        <article>
+          <h2>1) Morning Light</h2>
+          <p>Allyx walks in and windows wake,
+like dawn deciding not to wait.
+Even the quiet starts to sing,
+and ordinary things feel great.</p>
+        </article>
+
+        <article>
+          <h2>2) Orbit</h2>
+          <p>Some hearts are stars, remote and bright;
+Allyx is gravity and glow.
+Not loud, just steady in the dark,
+the kind of light you come to know.</p>
+        </article>
+
+        <article>
+          <h2>3) Pocket Compass</h2>
+          <p>When maps get torn by wind and doubt,
+I check the north in Allyx’s name.
+Some people point with words alone;
+Allyx points home without a frame.</p>
+        </article>
+
+        <article>
+          <h2>4) Rain on Rooftops</h2>
+          <p>Rain taps stories on the roof,
+soft code only night can read.
+Allyx laughs, and storms turn small;
+thunder learns a gentler speed.</p>
+        </article>
+
+        <article>
+          <h2>5) Still, Bright Thing</h2>
+          <p>In a world that spins too fast,
+Allyx is a still, bright thing—
+a pause, a breath, a held-out hand,
+a quiet place where futures sing.</p>
+        </article>
+      </section>
+
+      <footer>Made with care 🤖</footer>
+    </main>
+  </body>
+</html>
